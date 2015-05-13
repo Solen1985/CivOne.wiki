@@ -2,6 +2,7 @@ CivOne is being developed for .NET 4.0/Mono and it is intended to run on Windows
 * Visual Studio Code: <https://code.visualstudio.com/>
 * .NET Framework 4.0 (Windows only): <https://www.microsoft.com/en-us/download/details.aspx?id=17851>
 * Mono (Linux, MacOS, optional on Windows): <http://www.mono-project.com/>
+* The original game files for Sid Meier's Civilization. They should be placed in the ~/data/ directory. For more information: <https://github.com/SWY1985/CivOne/wiki/Project-files-folders>
 
 After you've downloaded and installed the proper tools you can download or clone CivOne.
 In Visual Studio Code, choose File > Open Folder...

@@ -8,7 +8,7 @@ In Visual Studio Code, choose File > Open Folder...
 Choose the folder where you downloaded CivOne.
 Now follow the platform specific instructions.
 
-### Windows
+## Windows
 * Debugging is not yet supported in Windows.
 * I have not tested this project in Visual Studio, only in Visual Studio Code, but it will probably work in Visual Studio without any issues.
 * You can change the compiler by editing the "args" setting in ~/.settings/tasks.json. You can choose msbuild (.NET) or xbuild (Mono).
@@ -22,7 +22,7 @@ Now follow the platform specific instructions.
 	- To compile: build [msbuild|xbuild] build
 	- To run: build [msbuild|xbuild] run
 
-### Linux
+## Linux
 * Visual Studio Code is currently only available for 64-bit Linux on Intel processors.
 * You need to change the file ~/.settings/tasks.json to this:
 
@@ -37,5 +37,5 @@ Now follow the platform specific instructions.
 * To compile the project, press Ctrl+Shift+B.
 * You can run and debug, the project by pressing F5, or by clicking the Debug icon in the toolbar (left) and pressing the Play button.
 
-### MacOS X
+## MacOS X
 I do not own a Mac so I can not test this at the moment. If you've managed to get the project running on MacOS, please let me know how you did it so I can add instructions to the website.

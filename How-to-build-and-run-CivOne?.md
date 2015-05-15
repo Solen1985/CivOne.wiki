@@ -28,11 +28,11 @@ Now follow the platform specific instructions.
 * You need to change the file ~/.settings/tasks.json to this:
 
 ```
-    {
-        "version": "0.1.0",
-        "command": "xbuild,
-        "args": ["CivOne.csproj"]
-    }
+{
+	"version": "0.1.0",
+	"command": "xbuild",
+	"args": ["CivOne.csproj"]
+}
 ```
 
 * To compile the project, press Ctrl+Shift+B.

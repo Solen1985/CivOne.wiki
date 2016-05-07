@@ -10,6 +10,7 @@ CivOne has the following files/folder layout:
 .gitignore
 build.bat
 CivOne.csproj
+civone-mac
 demo.bat
 LICENCE
 README.md
@@ -45,6 +46,9 @@ This file is used on Windows to build and run CivOne.
 
 ##File: CivOne.csproj
 This (XML) file is used by the compiler. For more infomation: <https://msdn.microsoft.com/en-us/library/dd576348.aspx>
+
+##File: civone-mac
+This file is needed to create a MacOS X launcher package.
 
 ##File: demo.bat
 This file is used on Windows to show the demo screen.

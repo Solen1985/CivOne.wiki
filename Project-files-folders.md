@@ -1,7 +1,7 @@
 CivOne has the following files/folder layout:
 
 ```
-[.settings]
+[.vscode]
 [bin]
 [data]
 [obj]
@@ -16,7 +16,7 @@ README.md
 setup.bat
 ```
 
-##Directory: .settings
+##Directory: .vscode
 This directory contains .json files that are used by Visual Studio Code. They contain the configuration used to compile and launch the code.
 
 ##Directory: bin

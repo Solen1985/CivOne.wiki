@@ -1,6 +1,6 @@
-CivOne is being developed for .NET 4.0/Mono and it is intended to run on Windows, MacOS X and Linux. To build/run CivOne, you need the following:
+CivOne is being developed for .NET 4.5/Mono and it is intended to run on Windows, MacOS X and Linux. To build/run CivOne, you need the following:
 * Visual Studio Code: <https://code.visualstudio.com/>
-* .NET Framework 4.0 (Windows only): <https://www.microsoft.com/en-us/download/details.aspx?id=17851>
+* .NET Framework 4.5 (Windows only): <https://www.microsoft.com/en-us/download/details.aspx?id=30653>
 * Mono (Linux, MacOS, optional on Windows): <http://www.mono-project.com/>
 * The original game files for Sid Meier's Civilization. They should be placed in the ~/data/ directory. For more information: <https://github.com/SWY1985/CivOne/wiki/Project-files-folders>
 
@@ -10,7 +10,7 @@ Choose the folder where you downloaded CivOne.
 Now follow the platform specific instructions.
 
 ## Windows
-* Debugging is not yet supported in Windows.
+* Debugging is not supported in Windows.
 * I have not tested this project in Visual Studio, only in Visual Studio Code, but it will probably work in Visual Studio without any issues.
 * You can change the compiler by editing the "args" setting in ~/.settings/tasks.json. You can choose msbuild (.NET) or xbuild (Mono).
 * You should have a PATH reference to msbuild (for .NET) or xbuild (for Mono). Open Computer Properties > Advanced system settings > Enviromental variables.
@@ -24,19 +24,13 @@ Now follow the platform specific instructions.
 	- To run: build [msbuild|xbuild] run
 
 ## Linux
-* Visual Studio Code is currently only available for 64-bit Linux on Intel processors.
-* You need to change the file ~/.settings/tasks.json to this:
-
-```
-{
-	"version": "0.1.0",
-	"command": "xbuild",
-	"args": ["CivOne.csproj"]
-}
-```
-
+* I have only tested this on a 64 bit build of Visual Studio Code for Linux, but it should work on a 32 bit version as well.
+* You need to install the latest version of Mono from the Mono website (<http://www.mono-project.com/>), the default Mono package from Ubuntu Linux did not work for me.
 * To compile the project, press Ctrl+Shift+B.
-* You can run and debug, the project by pressing F5, or by clicking the Debug icon in the toolbar (left) and pressing the Play button.
+* You can run and debug, the project by pressing F5, or by clicking the Debug icon in the toolbar (left) and pressing the Play button. (This does not seem to work at the moment, please use the command line alternative for now)
+* Alternatively, you can build and run from the terminal:
+	- To compile: xbuild CivOne.csproj
+	- To run: xbuild bin/CivOne.exe
 
 ## MacOS X
-I do not own a Mac so I can not test this at the moment. If you've managed to get the project running on MacOS, please let me know how you did it so I can add instructions to the website.
+MacOS X instructions coming soon.

@@ -27,10 +27,11 @@ Now follow the platform specific instructions.
 * I have only tested this on a 64 bit build of Visual Studio Code for Linux, but it should work on a 32 bit version as well.
 * You need to install the latest version of Mono from the Mono website (<http://www.mono-project.com/>), the default Mono package from Ubuntu Linux did not work for me.
 * To compile the project, press Ctrl+Shift+B.
-* You can run and debug, the project by pressing F5, or by clicking the Debug icon in the toolbar (left) and pressing the Play button. (This does not seem to work at the moment, please use the command line alternative for now)
+* You can run and debug, the project by pressing F5, or by clicking the Debug icon in the toolbar (left) and pressing the Play button.
 * Alternatively, you can build and run from the terminal:
 	- To compile: xbuild CivOne.csproj
-	- To run: xbuild bin/CivOne.exe
+	- To run: bin/CivOne.exe
+	- To run setup: bin/CivOne.exe setup
 
 ## MacOS X
 MacOS X instructions coming soon.

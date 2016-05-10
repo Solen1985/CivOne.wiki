@@ -36,4 +36,9 @@ Now follow the platform specific instructions.
 	- To run setup: bin/CivOne.exe setup
 
 ## MacOS X
-MacOS X instructions coming soon.
+CivOne runs on Mac OS X 10.6 and higher, but Visual Studio Code requires OS X 10.10 or higher. For the best development environment, please use OS X 10.10 or hight with Visual Studio Code.
+### Building and running on OS X 10.10
+* You need to download the following packages:
+	- Visual Studio Code: <https://code.visualstudio.com/>
+	- Mono 32-bit (the Universal Installer did not work for me): <http://www.mono-project.com/download/#download-mac>
+* (work in progress, more instructions coming soon)

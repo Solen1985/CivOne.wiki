@@ -1,6 +1,6 @@
 **Links:**
 * [CivOne Website](http://www.civone.com/)
-* [CivOne Wiki](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-CivOne%3F)
+* [CivOne Wiki](https://github.com/SWY1985/CivOne/wiki/)
 
 **FAQ:**
 * [How to build/run CivOne?](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-CivOne%3F)

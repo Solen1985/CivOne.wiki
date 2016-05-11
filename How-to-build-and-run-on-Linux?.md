@@ -12,5 +12,6 @@ I recommend you use Visual Studio Code for development, as it will automatically
 	- To compile: xbuild CivOne.csproj
 	- To run: bin/CivOne.exe
 	- To run setup: bin/CivOne.exe setup
+
 ## Building and running without Visual Studio Code
 (TODO)

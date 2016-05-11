@@ -11,6 +11,7 @@ Now follow the platform specific instructions.
 
 ## Windows
 I recommend you use Visual Studio Code for development, as it will automatically format the files in the right way.
+
 ### Building with Visual Studio Code
 * Debugging is not supported in Windows.
 * I have not tested this project in Visual Studio, only in Visual Studio Code, but it will probably work in Visual Studio without any issues. If you wish to contribute code, please use Visual Studio Code.
@@ -27,9 +28,11 @@ I recommend you use Visual Studio Code for development, as it will automatically
 	- To compile: build [msbuild|xbuild] build
 	- To run: build [msbuild|xbuild] run
 	- To run setup: build [msbuild|xbuild] setup
+
 ### Building with Microsoft Visual Studio 2012 or later
 Note: While this is easiest way to get the project running, it is not recommended if you plan on contributing code. Visual Studio will make unwanted changes to the project file and it will probably screw up the line endings and tab indents.
 * (TODO)
+
 ### Building and running without Visual Studio (Code)
 (TODO)
 
@@ -54,6 +57,7 @@ I recommend you use Visual Studio Code for development, as it will automatically
 ## MacOS X
 I recommend you use Visual Studio Code for development, as it will automatically format the files in the right way.
 CivOne runs on Mac OS X 10.7 and higher, but Visual Studio Code requires OS X 10.10 or higher.
+
 ### Building with Visual Studio Code (requires OS X 10.10 or higher)
 * You need to download the following packages:
 	- Visual Studio Code: <https://code.visualstudio.com/>
@@ -63,5 +67,6 @@ CivOne runs on Mac OS X 10.7 and higher, but Visual Studio Code requires OS X 10
 * To run and debug the project, press F5, or click the debug icon in the toolbar and click the Play icon.
 	- To launch: Select Launch CivOne from the dropdown list.
 	- To setup: Select Setup CivOne from the dropdown list.
+
 ### Building and running without Visual Studio Code (useful for OS X 10.9 and lower)
 (TODO)

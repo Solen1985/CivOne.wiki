@@ -18,7 +18,7 @@ I recommend you use Visual Studio Code for development, as it will automatically
 	- To run setup: build [msbuild|xbuild] setup
 
 ## Building with Microsoft Visual Studio 2012 or later
-Note: While this is easiest way to get the project running, it is not recommended if you plan on contributing code. Visual Studio will make unwanted changes to the project file and it will probably screw up the line endings and tab indents.
+Note: While this is problably the easiest way to get the project running, it is not recommended if you plan on contributing code. Visual Studio will make unwanted changes to the project file and it will probably mess with the line endings and tab indents.
 * (TODO)
 
 ## Building and running without Visual Studio (Code)

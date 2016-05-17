@@ -1,6 +1,6 @@
-CivOne is being developed for .NET 4.5/Mono and it is intended to run on Windows, MacOS X and Linux. To build/run CivOne, you need the following:
+CivOne is being developed for .NET 4.0/Mono and it is intended to run on Windows, MacOS X and Linux. To build/run CivOne, you need the following:
 * Visual Studio Code: <https://code.visualstudio.com/>
-* .NET Framework 4.5 (Windows only): <https://www.microsoft.com/en-us/download/details.aspx?id=30653>
+* .NET Framework 4.0 (Windows only): <https://www.microsoft.com/en-us/download/details.aspx?id=30653>
 * Mono (Linux, MacOS, optional on Windows): <http://www.mono-project.com/>
 * The original game files for Sid Meier's Civilization. They should be placed in the ~/data/ directory. For more information: <https://github.com/SWY1985/CivOne/wiki/Project-files-folders>
 

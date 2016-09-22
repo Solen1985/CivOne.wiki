@@ -4,7 +4,7 @@ Welcome to the CivOne wiki.
 CivOne is an open source project under the Creative Commons licence, aiming at recreating Sid Meier's Civilization.
 
 # Status
-* Building Effects (TODO)
+* [Building Effects](https://github.com/SWY1985/CivOne/wiki/Status:-Building-Effects)
 * [World Wonder Effects](https://github.com/SWY1985/CivOne/wiki/Status:-World-Wonder-Effects)
 
 # Frequently Asked Questions

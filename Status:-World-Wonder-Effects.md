@@ -1,6 +1,7 @@
 Here is an overview of the World Wonder effects, and the ones that are already implemented:
 
 ## Implemented
+* Apollo Program
 * Copernicus' Observatory
 * Lighthouse
 * Magellan's Expedition
@@ -9,7 +10,6 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * SETI Program
 
 ## Not yet implemented
-* Apollo Program
 * Colossus
 * Cure for Cancer
 * Darwin's Voyage

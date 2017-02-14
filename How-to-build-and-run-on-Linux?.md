@@ -1,3 +1,7 @@
+The information on this page is out of date and needs to be rewritten!
+
+***
+
 I recommend you use Visual Studio Code for development, as it will automatically format the files in the right way.
 ## Building with Visual Studio Code
 * You need to download the following:

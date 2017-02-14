@@ -1,3 +1,7 @@
+The information on this page is out of date and needs to be rewritten!
+
+***
+
 I recommend you use Visual Studio Code for development, as it will automatically format the files in the right way.
 CivOne runs on Mac OS X 10.7 and higher, but Visual Studio Code requires OS X 10.10 or higher.
 

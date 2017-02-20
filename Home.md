@@ -6,6 +6,7 @@ CivOne is an open source project under the Creative Commons licence, aiming at r
 # Status
 * [Building Effects](https://github.com/SWY1985/CivOne/wiki/Status:-Building-Effects)
 * [World Wonder Effects](https://github.com/SWY1985/CivOne/wiki/Status:-World-Wonder-Effects)
+* [City view rendering](https://github.com/SWY1985/CivOne/wiki/Status:-City-view-rendering)
 
 # Frequently Asked Questions
 * [How to build/run CivOne?](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-CivOne%3F)

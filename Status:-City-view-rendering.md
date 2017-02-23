@@ -2,36 +2,35 @@ Here's an overview of things that are rendered in the City View screen:
 
 ## Implemented
 * Aqueduct
+* Bank
+* Cathedral
 * Citizens
 * City Walls
+* Colosseum
 * Colossus
+* Courthouse
+* Granary
 * Great Wall
+* Library
+* MarketPlace
+* Temple
 * Pyramids
+* University
 
 ## Not yet implemented
 * Apollo Program
-* Bank
-* Cathedral
-* Colosseum
 * Copernicus' Observatory
-* Courthouse
 * Cure for Cancer
 * Darwin's Voyage
 * Factory
-* Granary
 * Great Library
-* Great Wall
 * Hanging Gardens
 * Hoover Dam
 * Hydro Plant
 * Isaac Newton's College
-* J.S. Bach's Cathedral
-* Library
-* Lighthouse
+* J.S. Bach's Cathedral* Lighthouse
 * Magellan's Expedition
-* Manhattan Project
-* MarketPlace
-* Mass Transit
+* Manhattan Project* Mass Transit
 * Mfg. Plant
 * Michelangelo's Chapel
 * Oracle
@@ -41,6 +40,5 @@ Here's an overview of things that are rendered in the City View screen:
 * SDI Defense
 * SETI Program
 * Shakespeare's Theatre
-* Temple
 * United Nations
-* University* Women's Suffrage
+* Women's Suffrage

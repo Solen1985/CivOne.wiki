@@ -8,11 +8,12 @@ I recommend you use Visual Studio Code for development, as it will automatically
 * VScode will ask you to Restore depencencies, click on the Restore button
 * To build the project, press Ctrl+Shift+B
 * To build and run the project, press F5
+* To build and run the project without debugging as it may not work in Windows, press Ctrl+F5 or click "Debug", then "Start Without Debugging"
 * Under the debug tab, there's a couple of options available:
 	- Launch Game will run the game normally
 	- Launch Setup will start the game with the Setup screen
 	- Launch Demo will show a demo screen
-	- Attack to process will allow you to bind the debugger to an already running instance, you will probably not need this option
+	- Attach to process will allow you to bind the debugger to an already-running instance. You will probably not need this option
 
 ## Building with Microsoft Visual Studio 2015
 Note: While this is problably the easiest way to get the project running, it is not recommended if you plan on contributing code. Visual Studio will make unwanted changes to the project file and it will probably mess with the line endings and tab indents.

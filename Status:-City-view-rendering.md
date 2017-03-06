@@ -11,13 +11,18 @@ Here's an overview of things that are rendered in the City View screen:
 * Colossus
 * Courthouse
 * Dirt roads
+* Factory
 * Granary
 * Great Wall
 * Library
 * Marketplace
+* Mfg. Plant
 * Modern roads
-* Temple
+* Nuclear Plant
 * Pyramids
+* Recycling Cntr.
+* SDI Defense
+* Temple
 * University
 
 ## Not yet implemented
@@ -26,7 +31,6 @@ Here's an overview of things that are rendered in the City View screen:
 * Copernicus' Observatory
 * Cure for Cancer
 * Darwin's Voyage
-* Factory
 * Great Library
 * Hanging Gardens
 * Hoover Dam
@@ -36,14 +40,10 @@ Here's an overview of things that are rendered in the City View screen:
 * J.S. Bach's Cathedral* Lighthouse
 * Magellan's Expedition
 * Manhattan Project* Mass Transit
-* Mfg. Plant
 * Michelangelo's Chapel
 * Modern houses/Skyscrapers
 * Oracle
-* Nuclear Plant
 * Power Plant
-* Recycling Cntr.
-* SDI Defense
 * SETI Program
 * Shakespeare's Theatre
 * United Nations

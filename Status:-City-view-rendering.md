@@ -39,9 +39,10 @@ Here's an overview of things that are rendered in the City View screen:
 * Hydro Plant
 * Industrial houses
 * Isaac Newton's College
-* J.S. Bach's Cathedral* Lighthouse
+* J.S. Bach's Cathedral
 * Magellan's Expedition
-* Manhattan Project* Mass Transit
+* Manhattan Project
+* Mass Transit
 * Michelangelo's Chapel
 * Modern houses/Skyscrapers
 * Power Plant

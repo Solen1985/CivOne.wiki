@@ -8,8 +8,8 @@ In Visual Studio Code, choose File > Open Folder...
 Choose the folder where you downloaded CivOne.
 Now follow the platform specific instructions.
 
-## Platforms (needs to be rewritten)
+## Platforms
 Follow your platform specific guide here:
-* [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F) (needs to be rewritten)
-* [OS X](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (needs to be rewritten)
-* [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F) (needs to be rewritten)
+* [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F)
+* [OS X](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date)
+* [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F)

@@ -11,5 +11,5 @@ Now follow the platform specific instructions.
 ## Platforms
 Follow your platform specific guide here:
 * [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F)
-* [OS X](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date)
+* [OS X](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date instructions)
 * [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F)

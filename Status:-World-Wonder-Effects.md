@@ -4,6 +4,7 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Apollo Program
 * Colossus
 * Copernicus' Observatory
+* Hanging Gardens
 * Lighthouse
 * Magellan's Expedition
 * Pyramids
@@ -14,7 +15,6 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Darwin's Voyage
 * Great Library
 * Great Wall
-* Hanging Gardens
 * Hoover Dam
 * Isaac Newton's College
 * J.S. Bach's Cathedral

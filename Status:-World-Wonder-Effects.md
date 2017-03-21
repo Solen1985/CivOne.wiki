@@ -5,10 +5,13 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Colossus
 * Copernicus' Observatory
 * Hanging Gardens
+* J.S. Bach's Cathedral
 * Lighthouse
 * Magellan's Expedition
+* Oracle
 * Pyramids
 * SETI Program
+* Shakespeare's Theatre
 
 ## Not yet implemented
 * Cure for Cancer
@@ -17,10 +20,7 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Great Wall
 * Hoover Dam
 * Isaac Newton's College
-* J.S. Bach's Cathedral
 * Manhattan Project
 * Michelangelo's Chapel
-* Oracle
-* Shakespeare's Theatre
 * United Nations
 * Women's Suffrage

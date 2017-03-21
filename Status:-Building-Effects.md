@@ -4,20 +4,21 @@ Here is an overview of the Building effects, and the ones that are already imple
 * Aqueduct
 * Bank
 * Cathedral
+* Colosseum
 * Factory
 * Granary
 * Library
 * MarketPlace
 * Nuclear Plant
+* Temple
 * University
 
 ## Partially implemented
 * Barracks [building does not yet expire]
-* City Walls [defense effects not yet implemented]
+* City Walls
 * Palace [corruption effects not yet implemented]
 
 ## Not yet implemented
-* Colosseum
 * Courthouse
 * Hydro Plant
 * Mass Transit
@@ -25,7 +26,6 @@ Here is an overview of the Building effects, and the ones that are already imple
 * Power Plant
 * Recycling Cntr.
 * SDI Defense
-* Temple
 
 ## Special buildings [not yet implemented]
 * SS Component [building this crashes the game]

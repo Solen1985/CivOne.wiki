@@ -4,6 +4,7 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Apollo Program
 * Colossus
 * Copernicus' Observatory
+* Cure for Cancer
 * Hanging Gardens
 * J.S. Bach's Cathedral
 * Lighthouse
@@ -14,7 +15,6 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Shakespeare's Theatre
 
 ## Not yet implemented
-* Cure for Cancer
 * Darwin's Voyage
 * Great Library
 * Great Wall

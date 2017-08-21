@@ -1,4 +1,4 @@
-CivOne is being developed for .NET Core 1.1 and it is intended to run on Windows, MacOS X and Linux. To build/run CivOne, you need the following:
+The CivOne library is being developed on top of .NET Standard 2.0. The OpenTK runtime uses .NET Core 2.0 and is intended to run on Windows, MacOS X and Linux. To build/run CivOne, you need the following:
 * Visual Studio Code: <https://code.visualstudio.com/>
 * .NET Core framework: <https://www.microsoft.com/net/core>
 * The original game files for Sid Meier's Civilization. They should be placed in the ~/data/ directory. For more information: <https://github.com/SWY1985/CivOne/wiki/Project-files-folders>
@@ -10,6 +10,12 @@ Now follow the platform specific instructions.
 
 ## Platforms
 Follow your platform specific guide here:
-* [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F)
+* [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F) (out of date instructions)
 * [OS X](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date instructions)
-* [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F)
+* [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F) (out of date instructions)
+
+## Runtimes
+The development of this project currently focusses on the OpenTK runtime, which uses .NET Core 2.0 and OpenTK. There's also an experimental .NET 4.7 runtime which uses WinForms.
+
+## Plugins
+CivOne supports plugins, though the API is incomplete. For early samples of the possibilities, have a look at the [CivOne-Plugins repository](https://github.com/SWY1985/CivOne-Plugins/). The API is still under development and subject to change. If you want to develop a plugin, be prepared for breaking API changes.

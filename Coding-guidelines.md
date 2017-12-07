@@ -142,7 +142,7 @@ The argument for var is that complex Linq statements have complex type. My count
 * A single empty line between fields, methods, properties, etc is enough
 
 ## Compact code, but readability is more important
-This is a bit instinctive. Sometimes compact code makes the code hard to read. In these cases, it is better to seperate you code over multiple lines or statements. If you like compact code
+This is a bit instinctive. Sometimes compact code makes the code hard to read. In these cases, it is better to seperate you code over multiple lines or statements.
 
 ## Naming
 The following naming conventions are used:

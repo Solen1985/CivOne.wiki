@@ -11,13 +11,13 @@ Here is an overview of the Building effects, and the ones that are already imple
 * Library
 * MarketPlace
 * Nuclear Plant
+* Palace
 * Temple
 * University
 
 ## Partially implemented
 * Barracks [building does not yet expire]
 * City Walls
-* Palace [corruption effects not yet implemented]
 
 ## Not yet implemented
 * Hydro Plant

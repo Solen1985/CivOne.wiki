@@ -5,6 +5,7 @@ Here is an overview of the Building effects, and the ones that are already imple
 * Bank
 * Cathedral
 * Colosseum
+* Courthouse
 * Factory
 * Granary
 * Library
@@ -19,7 +20,6 @@ Here is an overview of the Building effects, and the ones that are already imple
 * Palace [corruption effects not yet implemented]
 
 ## Not yet implemented
-* Courthouse
 * Hydro Plant
 * Mass Transit
 * Mfg. Plant

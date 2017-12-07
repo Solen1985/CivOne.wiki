@@ -1,3 +1,6 @@
+**Getting started**
+* [Coding guidelines](https://github.com/SWY1985/CivOne/wiki/Coding-guidelines)
+
 **Links:**
 * [CivOne Website](http://www.civone.com/)
 * [CivOne Wiki](https://github.com/SWY1985/CivOne/wiki/)

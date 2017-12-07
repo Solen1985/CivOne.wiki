@@ -9,6 +9,7 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * J.S. Bach's Cathedral
 * Lighthouse
 * Magellan's Expedition
+* Manhattan Project
 * Oracle
 * Pyramids
 * SETI Program
@@ -20,7 +21,6 @@ Here is an overview of the World Wonder effects, and the ones that are already i
 * Great Wall
 * Hoover Dam
 * Isaac Newton's College
-* Manhattan Project
 * Michelangelo's Chapel
 * United Nations
 * Women's Suffrage

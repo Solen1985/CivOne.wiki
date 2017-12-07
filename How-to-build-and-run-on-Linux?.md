@@ -34,3 +34,6 @@ dotnet build
 ```
 dotnet run
 ```
+
+## Building and running with JetBrains Rider (TODO)
+...

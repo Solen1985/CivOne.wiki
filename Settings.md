@@ -1,10 +1,10 @@
 Settings are saved in text files in the ~\settings\ directory.
 Here's an overview of settings:
 
-## GraphicsMode
-The Graphics Mode setting has two possible values. Value 1 equals 256 colours (VGA mode). Value 2 equals 16 colours (EGA mode).
+## ArrowHelper
+When set to 1, the game will provide the player with helping arrows when using the regular 4-direction arrow keys. The game expects 2 key presses before a unit is moved. This was added because many laptops and some desktop keyboards lack a keypad.
 
-## Aspect Ratio
+## AspectRatio
 Since Civilization was developed for the 320x200 screen resolution, which is 16:10, and most computers run at a 4:3, 16:9 or 5:4 screen resolution, scaling is needed and everyone has personal preferences.
 The aspect ratio settings offers several options, which will either scale, letterbox or expand the game content to the game window.
 
@@ -40,3 +40,39 @@ The Expand setting will attempt to render the game contents to resolutions above
 | 1920x1080     | 5x    | 384x216            |
 | 1920x1280     | 6x    | 320x212            |
 | 2560x1080     | 5x    | 512x216            |
+
+## CursorType
+This changes the mouse cursor used by the game. Possible values are:
+* 0 (default)
+* 1 (built in/alternative)
+* 2 (no mouse graphics, use OS native cursor
+
+## CustomMapSize (experimental)
+Setting this to 1 will enable an extra menu before starting a new game, where the player can select a map size. Map sizes other than Normal (80x50) are not compatible with the Save Game format. As such, the save game function will be disabled when selecting alternative map sizes.
+
+## DebugMode
+This setting enables a debug (cheat) menu, where the player can change player advances, gold and science values, and add units to the game.
+
+## DeityEnabled (experimental)
+This enabled the Deity difficulty level.
+
+## DestroyAnimation
+Changing this to 1 will use an alternative animation for destroying units.
+
+## ExpandWidth/ExpandHeight (experimental)
+Setting these values to 320-512 (width), 200-384 (height), in combination with AspectRatio Expand, will force the game to use an alternative resolution. For example, setting width to 424 and height to 240 will force a 16:9 screen resolution.
+
+## FullScreen
+Setting this to 1 will start the game in full screen mode.
+
+## GraphicsMode
+The Graphics Mode setting has two possible values. Value 1 equals 256 colours (VGA mode). Value 2 equals 16 colours (EGA mode).
+
+## RevealWorld
+Setting this to 1 will start the game with the entire map visible. This is the same as using the Shift 5+6 cheat in game.
+
+## Scale
+This setting will set the initial scale mode. For example, setting this to 2 will set scaling to 2x, meaning the game window will be 640x400 pixels (2 times 320x200 pixels).
+
+## Sidebar
+Setting this to 1 will move the game side bar (info bar) to the right, just like in Sid Meier's Colonization.

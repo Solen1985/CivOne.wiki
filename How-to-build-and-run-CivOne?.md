@@ -15,7 +15,8 @@ Follow your platform specific guide here:
 * [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F) (out of date instructions)
 
 ## Runtimes
-The development of this project currently focusses on the OpenTK runtime, which uses .NET Core 2.0 and OpenTK. There's also an experimental .NET 4.7 runtime which uses WinForms.
+The development of this project currently focusses on the SDL runtime, which uses .NET Core 2.0 and SDL. There is an OpenTK runtime as well, but it is no longer maintained, and there's an experimental .NET 4.7 runtime which uses WinForms.
+I have done some experiments and the game can run on Xamarin, so an Android version is likely to happen in the future.
 
 ## Plugins
 CivOne supports plugins, though the API is incomplete. For early samples of the possibilities, have a look at the [CivOne-Plugins repository](https://github.com/SWY1985/CivOne-Plugins/). The API is still under development and subject to change. If you want to develop a plugin, be prepared for breaking API changes.

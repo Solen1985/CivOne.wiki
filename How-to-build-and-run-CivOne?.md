@@ -10,9 +10,9 @@ Now follow the platform specific instructions.
 
 ## Platforms
 Follow your platform specific guide here:
-* [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F) (out of date instructions)
-* [OS X](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date instructions)
-* [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F) (out of date instructions)
+* [Windows](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Windows%3F)
+* [Linux](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-Linux%3F)
+* [macOS](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date instructions)
 
 ## Runtimes
 The development of this project currently focusses on the SDL runtime, which uses .NET Core 2.0 and SDL. There is an OpenTK runtime as well, but it is no longer maintained, and there's an experimental .NET 4.7 runtime which uses WinForms.

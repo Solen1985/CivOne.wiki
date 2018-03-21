@@ -15,7 +15,8 @@ Follow your platform specific guide here:
 * [macOS](https://github.com/SWY1985/CivOne/wiki/How-to-build-and-run-on-OS-X%3F) (out of date instructions)
 
 ## Runtimes
-The development of this project currently focusses on the SDL runtime, which uses .NET Core 2.0 and SDL. There is an OpenTK runtime as well, but it is no longer maintained, and there's an experimental .NET 4.7 runtime which uses WinForms.
+The development of this project currently focusses on the SDL runtime, which uses .NET Core 2.0 and SDL. There used to be an OpenTK runtime as well, but it is no longer maintained. If you're interested, you can find the code in the OpenTK branch.
+There's a win32/.NET4.7 runtime as well, but it is also no longer maintained. The code can be found in the win32 branch.
 I have done some experiments and the game can run on Xamarin, so an Android version is likely to happen in the future.
 
 ## Plugins

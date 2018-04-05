@@ -1,5 +1,8 @@
 **Getting started**
-* [Coding guidelines](https://github.com/SWY1985/CivOne/wiki/Coding-guidelines)
+* [Contributing](https://github.com/SWY1985/CivOne/blob/master/docs/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/SWY1985/CivOne/blob/master/docs/CODE_OF_CONDUCT.md)
+* [Coding guidelines](https://github.com/SWY1985/CivOne/blob/master/docs/CODING_GUIDELINES.md)
+* [Readme](https://github.com/SWY1985/CivOne/blob/master/docs/README.md)
 
 **Links:**
 * [CivOne Website](http://www.civone.com/)

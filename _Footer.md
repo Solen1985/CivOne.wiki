@@ -1,1 +1,1 @@
-Visit the website: [http://www.civone.org/](CivOne homepage)
+Visit the website: [CivOne homepage](http://www.civone.org/)

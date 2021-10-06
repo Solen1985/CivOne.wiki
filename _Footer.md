@@ -1,1 +1,1 @@
-Visit the website: [CivOne homepage](http://www.civone.org/)
+ 
